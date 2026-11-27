@@ -81,8 +81,6 @@
   <br/><br/>
   
   <!-- Alza Bot -->
-  <img src="https://img.shields.io/badge/FEATURED_PROJECT-222222?style=flat-square&labelColor=000000&logo=star&logoColor=white" alt="Featured"/>
-  
   <h1 style="margin-top: 10px; margin-bottom: 5px;">ALZA BOT</h1>
   <h3 style="margin-top: 0; color: #aaaaaa;">FOOTBALL LEAGUE MANAGER FOR DISCORD</h3>
   
@@ -113,8 +111,6 @@
   <br/><br/><br/>
 
   <!-- Kriol Bot -->
-  <img src="https://img.shields.io/badge/FEATURED_PROJECT-222222?style=flat-square&labelColor=000000&logo=star&logoColor=white" alt="Featured"/>
-  
   <h1 style="margin-top: 10px; margin-bottom: 5px;">KRIOL BOT</h1>
   <h3 style="margin-top: 0; color: #aaaaaa;">ADVANCED TICKET MANAGEMENT FOR DISCORD</h3>
   
