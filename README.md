@@ -1,18 +1,17 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
-<!-- HERO HEADER (تأثير الموجة والنص المتحرك) -->
+<!-- HERO HEADER -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <div align="center">
-  <!-- Wave Header with Animation -->
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0a0a0a,100:1a1a1a&height=280&section=header&text=FR3ON&fontSize=110&fontColor=ffffff&fontAlignY=35&animation=twinkling&desc=SOFTWARE%20DEVELOPER%20%7C%20PROJECT%20BUILDER&descAlignY=62&descSize=18&descColor=aaaaaa"/>
   
   <br/>
 
   <!-- Typing SVG Effect -->
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3500&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=true&width=600&height=40&lines=TURNING+IDEAS+INTO+REAL+PROJECTS;BUILDING+WEB+%26+DISCORD+APPLICATIONS;LEARN.+BUILD.+IMPROVE.+REPEAT." alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3500&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=true&width=600&height=40&lines=TURNING+IDEAS+INTO+REAL+PROJECTS;BUILDING+WEB+%26+DISCORD+APPLICATIONS;LEARN.+BUILD.+IMPROVE.+REPEAT.;OWNER+OF+ZAVERO+STUDIO" alt="Typing SVG"/>
 
   <br/><br/>
 
-  <!-- Social Links with Hover Effect -->
+  <!-- Social Links -->
   <a href="https://github.com/goatfr3on"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="GitHub"/></a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://discord.com/users/899513733599096843"><img src="https://img.shields.io/badge/DISCORD-000000?style=for-the-badge&logo=discord&logoColor=white&labelColor=000000" alt="Discord"/></a>
@@ -21,7 +20,7 @@
 <br/><br/>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
-<!-- ABOUT ME (مع تأثير المربع) -->
+<!-- ABOUT ME -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,100:111111&height=50&section=header&text=ABOUT%20ME&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%"/>
@@ -42,14 +41,14 @@
 
   <br/><br/>
 
-  <!-- Motto with Animated Glow -->
+  <!-- Motto -->
   <img src="https://img.shields.io/badge/-I%20BUILD%20THINGS%20THAT%20I%20WANT%20TO%20SEE%20EXIST.-1a1a1a?style=for-the-badge&labelColor=000000&color=1a1a1a" alt="Motto"/>
 </div>
 
 <br/><br/>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
-<!-- TECHNOLOGIES (مع تأثير التصنيف) -->
+<!-- TECHNOLOGIES -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,100:111111&height=50&section=header&text=TECHNOLOGIES&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%"/>
@@ -74,13 +73,14 @@
 <br/><br/>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
-<!-- FEATURED PROJECT (مع تأثير التوهج) -->
+<!-- FEATURED PROJECTS (ALZA & KRIOL) -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,100:111111&height=50&section=header&text=FEATURED%20PROJECT&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,100:111111&height=50&section=header&text=FEATURED%20PROJECTS&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%"/>
   
   <br/><br/>
   
+  <!-- Alza Bot -->
   <img src="https://img.shields.io/badge/FEATURED_PROJECT-222222?style=flat-square&labelColor=000000&logo=star&logoColor=white" alt="Featured"/>
   
   <h1 style="margin-top: 10px; margin-bottom: 5px;">ALZA BOT</h1>
@@ -108,9 +108,72 @@
 
   <a href="https://alzabot.is-a.dev/"><img src="https://img.shields.io/badge/WEBSITE-000000?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
   &nbsp;&nbsp;
-  <a href="https://alzabot.is-a.dev/premium"><img src="https://img.shields.io/badge/PREMIUM-000000?style=flat-square&logo=starship&logoColor=white" alt="Premium"/></a>
+  <a href="https://discord.gg/tUhrNaGPCK"><img src="https://img.shields.io/badge/SUPPORT_SERVER-000000?style=flat-square&logo=discord&logoColor=white" alt="Support Server"/></a>
+
+  <br/><br/><br/>
+
+  <!-- Kriol Bot -->
+  <img src="https://img.shields.io/badge/FEATURED_PROJECT-222222?style=flat-square&labelColor=000000&logo=star&logoColor=white" alt="Featured"/>
+  
+  <h1 style="margin-top: 10px; margin-bottom: 5px;">KRIOL BOT</h1>
+  <h3 style="margin-top: 0; color: #aaaaaa;">ADVANCED TICKET MANAGEMENT FOR DISCORD</h3>
+  
+  <p>KriolBot is built to give Discord communities everything they need to manage customer support, organize requests, and deliver a seamless support experience — all through one powerful and modern ticket management system.</p>
+  
+  <br/>
+
+  <img src="https://img.shields.io/badge/TICKET_SYSTEM-000000?style=flat-square&labelColor=333333" alt="Tickets"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/CUSTOM_FORMS-000000?style=flat-square&labelColor=333333" alt="Forms"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/TRANSCRIPTS-000000?style=flat-square&labelColor=333333" alt="Transcripts"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/AUTOMATION-000000?style=flat-square&labelColor=333333" alt="Automation"/>
+
+  <br/><br/>
+
+  <a href="https://kriolbot.pntr.dev/">
+    <img src="https://img.shields.io/badge/EXPLORE_KRIOL-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=000000" alt="Explore Kriol"/>
+  </a>
+
+  <br/><br/>
+
+  <a href="https://kriolbot.pntr.dev/"><img src="https://img.shields.io/badge/WEBSITE-000000?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
   &nbsp;&nbsp;
   <a href="https://discord.gg/tUhrNaGPCK"><img src="https://img.shields.io/badge/SUPPORT_SERVER-000000?style=flat-square&logo=discord&logoColor=white" alt="Support Server"/></a>
+</div>
+
+<br/><br/>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- KRIOL BOT FEATURES (تفاصيل من الملف) -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,100:111111&height=50&section=header&text=KRIOL%20BOT%20FEATURES&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%"/>
+  
+  <br/><br/>
+
+  <img src="https://img.shields.io/badge/ADVANCED_TICKETS-5_Panels_Per_Server-1a1a1a?style=for-the-badge&labelColor=000000" alt="Tickets"/>
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/CUSTOM_FORMS-Up_To_5_Questions-1a1a1a?style=for-the-badge&labelColor=000000" alt="Forms"/>
+  
+  <br/><br/>
+
+  <img src="https://img.shields.io/badge/HTML_TRANSCRIPTS-Auto_Generate-1a1a1a?style=for-the-badge&labelColor=000000" alt="Transcripts"/>
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/CSAT_RATINGS-1_To_5_Stars-1a1a1a?style=for-the-badge&labelColor=000000" alt="CSAT"/>
+  
+  <br/><br/>
+
+  <img src="https://img.shields.io/badge/SMART_REPLIES-Keyword_Based-1a1a1a?style=for-the-badge&labelColor=000000" alt="Smart Replies"/>
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/SLA_REMINDERS-Automated-1a1a1a?style=for-the-badge&labelColor=000000" alt="SLA"/>
+  
+  <br/><br/>
+
+  <img src="https://img.shields.io/badge/16_LANGUAGES-Full_Localization-1a1a1a?style=for-the-badge&labelColor=000000" alt="Languages"/>
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/WEB_DASHBOARD-OAuth2_Secure-1a1a1a?style=for-the-badge&labelColor=000000" alt="Dashboard"/>
 </div>
 
 <br/><br/>
@@ -123,7 +186,13 @@
   
   <br/><br/>
 
-  <img src="https://img.shields.io/badge/CURRENTLY_WORKING_ON-Improving_Alza_Bot-1a1a1a?style=for-the-badge&labelColor=000000" alt="Working"/>
+  <img src="https://img.shields.io/badge/OWNER_OF-Zavero_Studio-1a1a1a?style=for-the-badge&labelColor=000000" alt="Owner"/>
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/OWNER_OF-Kriol_Bot_%26_Alza_Bot-1a1a1a?style=for-the-badge&labelColor=000000" alt="Owner"/>
+  
+  <br/><br/>
+
+  <img src="https://img.shields.io/badge/CURRENTLY_WORKING_ON-Improving_Kriol_%26_Alza-1a1a1a?style=for-the-badge&labelColor=000000" alt="Working"/>
   &nbsp;&nbsp;
   <img src="https://img.shields.io/badge/CURRENTLY_LEARNING-Advanced_TS_%26_Next.js-1a1a1a?style=for-the-badge&labelColor=000000" alt="Learning"/>
   
@@ -137,7 +206,7 @@
 <br/><br/>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
-<!-- FOOTER (موجة متحركة) -->
+<!-- FOOTER -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,100:000000&height=120&section=footer"/>
