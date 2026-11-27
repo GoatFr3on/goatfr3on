@@ -146,39 +146,6 @@
 <br/><br/>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
-<!-- KRIOL BOT FEATURES (تفاصيل من الملف) -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,100:111111&height=50&section=header&text=KRIOL%20BOT%20FEATURES&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%"/>
-  
-  <br/><br/>
-
-  <img src="https://img.shields.io/badge/ADVANCED_TICKETS-5_Panels_Per_Server-1a1a1a?style=for-the-badge&labelColor=000000" alt="Tickets"/>
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/CUSTOM_FORMS-Up_To_5_Questions-1a1a1a?style=for-the-badge&labelColor=000000" alt="Forms"/>
-  
-  <br/><br/>
-
-  <img src="https://img.shields.io/badge/HTML_TRANSCRIPTS-Auto_Generate-1a1a1a?style=for-the-badge&labelColor=000000" alt="Transcripts"/>
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/CSAT_RATINGS-1_To_5_Stars-1a1a1a?style=for-the-badge&labelColor=000000" alt="CSAT"/>
-  
-  <br/><br/>
-
-  <img src="https://img.shields.io/badge/SMART_REPLIES-Keyword_Based-1a1a1a?style=for-the-badge&labelColor=000000" alt="Smart Replies"/>
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/SLA_REMINDERS-Automated-1a1a1a?style=for-the-badge&labelColor=000000" alt="SLA"/>
-  
-  <br/><br/>
-
-  <img src="https://img.shields.io/badge/16_LANGUAGES-Full_Localization-1a1a1a?style=for-the-badge&labelColor=000000" alt="Languages"/>
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/WEB_DASHBOARD-OAuth2_Secure-1a1a1a?style=for-the-badge&labelColor=000000" alt="Dashboard"/>
-</div>
-
-<br/><br/>
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
 <!-- EXTRA INFO -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <div align="center">
