@@ -7,7 +7,7 @@
   <br/>
 
   <!-- Typing SVG Effect -->
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3500&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=true&width=600&height=40&lines=TURNING+IDEAS+INTO+REAL+PROJECTS;BUILDING+WEB+%26+DISCORD+APPLICATIONS;LEARN.+BUILD.+IMPROVE.+REPEAT.;OWNER+OF+ZAVERO+STUDIO" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3500&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=true&width=600&height=40&lines=TURNING+IDEAS+INTO+REAL+PROJECTS;BUILDING+WEB+%26+DISCORD+APPLICATIONS;OWNER+OF+ZAVERO+STUDIO;OWNER+OF+ALZA+%26+KRIOL+BOT" alt="Typing SVG"/>
 
   <br/><br/>
 
@@ -15,6 +15,8 @@
   <a href="https://github.com/goatfr3on"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="GitHub"/></a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://discord.com/users/899513733599096843"><img src="https://img.shields.io/badge/DISCORD-000000?style=for-the-badge&logo=discord&logoColor=white&labelColor=000000" alt="Discord"/></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://fr3on.pntr.dev/"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=000000" alt="Portfolio"/></a>
 </div>
 
 <br/><br/>
@@ -37,7 +39,9 @@
   &nbsp;
   <img src="https://img.shields.io/badge/Status-Open_to_Work-1a1a1a?style=flat-square&labelColor=000000" alt="Status"/>
   &nbsp;
-  <img src="https://img.shields.io/badge/Focus-Web_%26_Discord-1a1a1a?style=flat-square&labelColor=000000" alt="Focus"/>
+  <img src="https://img.shields.io/badge/Owner_of-Zavero_Studio-1a1a1a?style=flat-square&labelColor=000000" alt="Owner"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Owner_of-Alza_%26_Kriol-1a1a1a?style=flat-square&labelColor=000000" alt="Owner"/>
 
   <br/><br/>
 
@@ -142,7 +146,46 @@
 <br/><br/>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
-<!-- EXTRA INFO -->
+<!-- ZAVERO STUDIO & KRIOL BOT -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,100:111111&height=50&section=header&text=ZAVERO%20STUDIO%20%26%20KRIOL%20BOT&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%"/>
+  
+  <br/><br/>
+
+  <p><b>Zavero Studio</b> is the creative hub behind <b>Alza Bot</b> and <b>KriolBot</b>.</p>
+  <p>We build premium Discord bots and web applications for communities worldwide.</p>
+  <p>KriolBot is our dedicated ticket support system, designed to handle customer support, requests, and feedback seamlessly.</p>
+
+  <br/>
+
+  <h3 style="color: #aaaaaa;">TEAM</h3>
+  <br/>
+
+  <img src="https://img.shields.io/badge/FR3ON-Owner_%26_Lead_Developer-1a1a1a?style=for-the-badge&labelColor=000000&logo=discord&logoColor=white" alt="Fr3on"/>
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/N1MROD-Co--Owner_%26_Partnerships-1a1a1a?style=for-the-badge&labelColor=000000&logo=discord&logoColor=white" alt="N1mrod"/>
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/EXXT-Co--Owner_%26_Partnerships-1a1a1a?style=for-the-badge&labelColor=000000&logo=discord&logoColor=white" alt="Exxt"/>
+  
+  <br/><br/>
+
+  <h3 style="color: #aaaaaa;">SOCIAL MEDIA</h3>
+  <br/>
+
+  <a href="https://www.youtube.com/@zavero_studio">
+    <img src="https://img.shields.io/badge/YOUTUBE-@zavero__studio-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.tiktok.com/@zavero_studio">
+    <img src="https://img.shields.io/badge/TIKTOK-@zavero__studio-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
+  </a>
+</div>
+
+<br/><br/>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- WHAT I'M DOING -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,100:111111&height=50&section=header&text=WHAT%20I'M%20DOING&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%"/>
@@ -180,5 +223,5 @@
 
   <br/>
 
-  <sub>FR3ON © 2026</sub>
+  <sub>FR3ON © 2026 | Zavero Studio</sub>
 </div>
