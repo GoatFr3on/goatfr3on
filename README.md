@@ -146,7 +146,7 @@
 <br/><br/>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
-<!-- ZAVERO STUDIO & KRIOL BOT (بدون فريق) -->
+<!-- ZAVERO STUDIO & KRIOL BOT -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,100:111111&height=50&section=header&text=ZAVERO%20STUDIO%20%26%20KRIOL%20BOT&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%"/>
