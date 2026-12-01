@@ -146,34 +146,6 @@
 <br/><br/>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
-<!-- ZAVERO STUDIO & KRIOL BOT (بدون صورة مكسورة) -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,100:111111&height=50&section=header&text=ZAVERO%20STUDIO%20%26%20KRIOL%20BOT&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%"/>
-  
-  <br/><br/>
-
-  <p><b>Zavero Studio</b> is the creative hub behind <b>Alza Bot</b> and <b>KriolBot</b>.</p>
-  <p>We build premium Discord bots and web applications for communities worldwide.</p>
-  <p>KriolBot is our dedicated ticket support system, designed to handle customer support, requests, and feedback seamlessly.</p>
-
-  <br/><br/>
-
-  <h3 style="color: #aaaaaa;">SOCIAL MEDIA</h3>
-  <br/>
-
-  <a href="https://www.youtube.com/@zavero_studio">
-    <img src="https://img.shields.io/badge/YOUTUBE-@zavero__studio-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.tiktok.com/@zavero_studio">
-    <img src="https://img.shields.io/badge/TIKTOK-@zavero__studio-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-  </a>
-</div>
-
-<br/><br/>
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
 <!-- WHAT I'M DOING -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <div align="center">
