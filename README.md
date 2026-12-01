@@ -146,7 +146,7 @@
 <br/><br/>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
-<!-- ZAVERO STUDIO & KRIOL BOT -->
+<!-- ZAVERO STUDIO & KRIOL BOT (بدون فريق) -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,100:111111&height=50&section=header&text=ZAVERO%20STUDIO%20%26%20KRIOL%20BOT&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%"/>
@@ -157,17 +157,6 @@
   <p>We build premium Discord bots and web applications for communities worldwide.</p>
   <p>KriolBot is our dedicated ticket support system, designed to handle customer support, requests, and feedback seamlessly.</p>
 
-  <br/>
-
-  <h3 style="color: #aaaaaa;">TEAM</h3>
-  <br/>
-
-  <img src="https://img.shields.io/badge/FR3ON-Owner_%26_Lead_Developer-1a1a1a?style=for-the-badge&labelColor=000000&logo=discord&logoColor=white" alt="Fr3on"/>
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/N1MROD-Co--Owner_%26_Partnerships-1a1a1a?style=for-the-badge&labelColor=000000&logo=discord&logoColor=white" alt="N1mrod"/>
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/EXXT-Co--Owner_%26_Partnerships-1a1a1a?style=for-the-badge&labelColor=000000&logo=discord&logoColor=white" alt="Exxt"/>
-  
   <br/><br/>
 
   <h3 style="color: #aaaaaa;">SOCIAL MEDIA</h3>
